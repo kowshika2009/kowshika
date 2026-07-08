@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-g-v)-99su_3q)@toev_650_#+-ymawfwl(vkltc-_^-0s3e(5f
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['kowshika.onrender.com','127.0.0.1','localhost']
 
 
 # Application definition
